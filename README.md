@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="https://github.com/hamza-al/marcus-ai/raw/main/assets/icon.png" alt="Marcus" height="120">
+  <img src="https://github.com/hamza-al/marcus-ai/raw/main/assets/icon.png" alt="Melo" height="120">
 </p>
 
-<h1 align="center">Marcus</h1>
+<h1 align="center">Melo</h1>
 
 <p align="center">
-  <strong>A spatial canvas for thinking, creating, and organizing with AI</strong>
-</p>
-
-<p align="center">
-  <a href="https://getmarcus.ai">getmarcus.ai</a>
+  <strong>A spatial AI workboard for knowledge work</strong>
 </p>
 
 <p align="center">
-  <img src="https://github.com/hamza-al/marcus-ai/raw/main/assets/preview.png" alt="Marcus Screenshot" width="800">
+  <a href="https://www.melo.so">www.melo.so</a>
+</p>
+
+<p align="center">
+  <img src="https://github.com/hamza-al/marcus-ai/raw/main/assets/preview.png" alt="Melo Screenshot" width="800">
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 - **Desktop Pets** — Animated companions that roam your title bar
 - **Integrations** — Calendar and reminders synced from Apple Calendar and Apple Reminders
 - **BYOK** — Bring your own API key for OpenAI, Anthropic, Google, and more
-- **Privacy First** — There is no Marcus server, your data stays locally on your machine
+- **Privacy First** — There is no Melo server, your data stays locally on your machine
 - **Auto Updates** — Stay current with seamless background updates
 
 ## Installation
@@ -58,18 +58,19 @@
 
 #### macOS
 
-- [Marcus-arm64.dmg](https://github.com/hamza-al/marcus-ai/releases/latest/download/Marcus-0.1.0-arm64-mac.dmg) — For Apple Silicon (M1, M2, M3, M4)
+- [Melo-arm64.dmg](https://github.com/hamza-al/marcus-ai/releases/latest/download/Marcus-0.1.0-arm64-mac.dmg) — For Apple Silicon (M1, M2, M3, M4)
 
 Or browse all versions on the [Releases](https://github.com/hamza-al/marcus-ai/releases) page.
 
 ### Install
 
 1. Download the DMG file
-2. Open the DMG and drag Marcus to your Applications folder
-3. Launch Marcus from Applications
-4. Add your API key in Settings to enable the AI assistant
+2. Open the DMG and drag Melo to your Applications folder
+3. Launch Melo from Applications
+4. Activate with your license key
+5. Add your API key in Settings to enable the AI assistant
 
-Marcus updates silently in the background. New versions are installed automatically when you relaunch.
+Melo updates silently in the background. New versions are installed automatically when you relaunch.
 
 ## System Requirements
 
@@ -84,7 +85,7 @@ Marcus updates silently in the background. New versions are installed automatica
 
 ## Support
 
-- **Website**: [getmarcus.ai](https://getmarcus.ai)
+- **Website**: [www.melo.so](https://www.melo.so)
 - **Bug Report**: [Open an issue](https://github.com/hamza-al/marcus-ai/issues)
 
 ---
